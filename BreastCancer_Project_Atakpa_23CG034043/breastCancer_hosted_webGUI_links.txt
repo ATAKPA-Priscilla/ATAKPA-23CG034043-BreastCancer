@@ -1,0 +1,6 @@
+Name: [ATAKPA, Priscilla]
+Matric Number: [23CG034043]
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model persistence method used: Joblib
+Live URL: [Paste your Streamlit URL]
+GitHub repository link: [Paste your GitHub link]
